@@ -1,0 +1,5 @@
+*.o
+*.dylib
+main
+a.out
+.DS_Store
